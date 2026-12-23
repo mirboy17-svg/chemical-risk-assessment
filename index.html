@@ -503,7 +503,7 @@
             <div class="menu-row flex items-center px-2 py-1 hover:bg-blue-50 rounded transition" data-menu-sec="6">
                 <input type="checkbox" value="6" class="print-checkbox w-4 h-4 text-blue-600 rounded border-gray-300 cursor-pointer mr-2" checked onchange="onSidebarCheckboxChange(6, this.checked)">
                 <input type="text" id="menu-num-6" value="4" placeholder="-" oninput="updateSectionNumber(6, this.value)" class="w-8 text-center text-sm font-bold bg-white border border-gray-300 rounded focus:border-blue-500 focus:ring-1 focus:ring-blue-500 outline-none py-0.5">
-                <input type="text" id="menu-title-input-6" value="화학물질 위험성 평가" oninput="updateMenuTitle(6, this.value)" class="flex-1 min-w-0 ml-1 py-1 px-1.5 text-sm font-bold text-gray-700 bg-transparent border border-transparent hover:border-gray-300 focus:bg-white focus:border-blue-500 rounded outline-none truncate transition">
+                <input type="text" id="menu-title-input-6" value="화학물질 위험성 평가(CHARM)" oninput="updateMenuTitle(6, this.value)" class="flex-1 min-w-0 ml-1 py-1 px-1.5 text-sm font-bold text-gray-700 bg-transparent border border-transparent hover:border-gray-300 focus:bg-white focus:border-blue-500 rounded outline-none truncate transition">
                 <a href="#section-6" title="해당 섹션으로 이동" onclick="if(window.innerWidth < 1024) toggleSidebar()" class="p-1 ml-1 text-gray-400 hover:text-blue-600 rounded hover:bg-blue-100 transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
             </div>
             <div class="menu-row flex items-center px-2 py-1 hover:bg-blue-50 rounded transition" data-menu-sec="7">
@@ -557,7 +557,7 @@
                         
                         <div class="flex flex-col">
                             <div class="flex flex-wrap items-center">
-                                <input type="text" id="custom-main-title" value="작업환경측정 통계 및 화학물질 위험성 평가" class="text-lg sm:text-xl font-bold text-gray-800 bg-transparent border-b-2 border-transparent hover:border-gray-300 focus:border-blue-500 outline-none transition w-full sm:w-[350px] print:border-none" oninput="updateMainTitle()">
+                                <input type="text" id="custom-main-title" value="작업환경측정 통계 및 화학물질 위험성 평가(CHARM)" class="text-lg sm:text-xl font-bold text-gray-800 bg-transparent border-b-2 border-transparent hover:border-gray-300 focus:border-blue-500 outline-none transition w-full sm:w-[350px] print:border-none" oninput="updateMainTitle()">
                                 <span id="top-subtitle-badge" class="hidden text-sm font-normal text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md ml-2 border border-blue-200 align-middle"></span>
                             </div>
                             <p class="text-xs text-gray-500 mt-1" id="top-status-msg">※ 시트 주소와 측정 기간을 입력하고 분석을 실행해 주세요.</p>
@@ -748,7 +748,7 @@
                     <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-transparent transition" id="modal-item-3"><input type="checkbox" value="3" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" checked onchange="onModalCheckboxChange(3, this.checked)"> <span id="modal-num-3" class="font-bold mr-1">3.</span> <span id="modal-title-3">분류별 측정 분포 및 초과 현황</span></label>
                     <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-transparent transition opacity-60" id="modal-item-4"><input type="checkbox" value="4" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" onchange="onModalCheckboxChange(4, this.checked)"> <span id="modal-num-4" class="font-bold mr-1">-</span> <span id="modal-title-4">단위사업체별 종합 현황</span></label>
                     <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-transparent transition opacity-60" id="modal-item-5"><input type="checkbox" value="5" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" onchange="onModalCheckboxChange(5, this.checked)"> <span id="modal-num-5" class="font-bold mr-1">-</span> <span id="modal-title-5">단위작업장소별 측정 현황</span></label>
-                    <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-transparent transition" id="modal-item-6"><input type="checkbox" value="6" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" checked onchange="onModalCheckboxChange(6, this.checked)"> <span id="modal-num-6" class="font-bold mr-1">4.</span> <span id="modal-title-6">화학물질 위험성 평가</span></label>
+                    <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-transparent transition" id="modal-item-6"><input type="checkbox" value="6" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" checked onchange="onModalCheckboxChange(6, this.checked)"> <span id="modal-num-6" class="font-bold mr-1">4.</span> <span id="modal-title-6">화학물질 위험성 평가(CHARM)</span></label>
                     <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-transparent transition" id="modal-item-7"><input type="checkbox" value="7" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" checked onchange="onModalCheckboxChange(7, this.checked)"> <span id="modal-num-7" class="font-bold mr-1">5.</span> <span id="modal-title-7">소음작업 및 강렬한 소음작업</span></label>
                     <label class="flex items-center cursor-pointer hover:bg-blue-100 p-1.5 rounded border border-blue-300 bg-white transition sm:col-span-2 shadow-sm font-bold mt-1 opacity-60" id="modal-item-8"><input type="checkbox" value="8" class="pdf-checkbox mr-2 w-4 h-4 text-blue-600 rounded border-gray-400 focus:ring-blue-500" onchange="onModalCheckboxChange(8, this.checked)"> <span id="modal-num-8" class="font-bold mr-1">-</span> <span id="modal-title-8">단위사업체별 보고서</span></label>
                 </div>
@@ -2461,7 +2461,7 @@
             document.getElementById('input-total-days').value = '0';
             
             const titleEl = document.getElementById('custom-main-title');
-            titleEl.value = '작업환경측정 통계 및 화학물질 위험성 평가';
+            titleEl.value = '작업환경측정 통계 및 화학물질 위험성 평가(CHARM)';
             titleEl.removeAttribute('data-filename');
             document.getElementById('top-subtitle-badge').classList.add('hidden');
             
@@ -2490,7 +2490,7 @@
                 document.getElementById('input-total-days').value = '0';
                 
                 const titleEl = document.getElementById('custom-main-title');
-                titleEl.value = '작업환경측정 통계 및 화학물질 위험성 평가';
+                titleEl.value = '작업환경측정 통계 및 화학물질 위험성 평가(CHARM)';
                 titleEl.removeAttribute('data-filename');
                 document.getElementById('top-subtitle-badge').classList.add('hidden');
                 
@@ -3635,7 +3635,7 @@
             const t3 = getTitle(3, '분류별 측정 분포 및 초과 현황');
             const t4 = getTitle(4, '단위사업체별 종합 현황');
             const t5 = getTitle(5, '단위작업장소별 측정 현황');
-            const t6 = getTitle(6, '화학물질 위험성 평가');
+            const t6 = getTitle(6, '화학물질 위험성 평가(CHARM)');
             const t7 = getTitle(7, '소음작업 및 강렬한 소음작업');
             const t8 = getTitle(8, '단위사업체별 보고서');
 
@@ -4393,7 +4393,7 @@
                             <p>※ 사업장명 : ${comp}</p>
                             <p>※ 화학물질 위험성평가 실시일 : ${evalDateStr}</p>
                             <p>※ 참여 근로자 : ${compSec6WorkerStr}</p>
-                            <p>※ 본 화학물질 위험성 평가는 최신 물질안전보건자료(MSDS) 및 작업환경측정결과 등 사전조사 데이터를 기초로 산정되었습니다.</p>
+                            <p>※ 본 화학물질 위험성 평가(CHARM)는 최신 물질안전보건자료(MSDS) 및 작업환경측정결과 등 사전조사 데이터를 기초로 산정되었습니다.</p>
                         </div>
                     `;
 
